@@ -1,0 +1,14 @@
+../BLEKĐEK/karte_ugui.c:31:7:UI_draw_karta_zadnja_stran	1
+../BLEKĐEK/karte_ugui.c:35:7:napis_win	1
+../BLEKĐEK/karte_ugui.c:44:7:napis_crnijaka	1
+../BLEKĐEK/karte_ugui.c:57:7:napis_lose	1
+../BLEKĐEK/karte_ugui.c:66:7:napis_draw	1
+../BLEKĐEK/karte_ugui.c:74:7:napis_sestevanje	2
+../BLEKĐEK/karte_ugui.c:95:7:UI_draw_mainmenu	1
+../BLEKĐEK/karte_ugui.c:112:7:UI_draw_player_roka	2
+../BLEKĐEK/karte_ugui.c:125:7:UI_draw_dealer_roka	4
+../BLEKĐEK/karte_ugui.c:136:7:UI_draw_money_menu	1
+../BLEKĐEK/karte_ugui.c:180:7:UI_rezultat	5
+../BLEKĐEK/karte_ugui.c:193:6:UI_denar	1
+../BLEKĐEK/karte_ugui.c:207:6:ukazi	1
+../BLEKĐEK/karte_ugui.c:221:6:LED_blackjack_animacija	3

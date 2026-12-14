@@ -1,0 +1,15 @@
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usart.h:2997:26:LL_USART_IsActiveFlag_RXNE_RXFNE	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usart.h:3023:26:LL_USART_IsActiveFlag_TXE_TXFNF	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usart.h:3910:26:LL_USART_IsEnabledIT_RXNE_RXFNE	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usart.h:3936:26:LL_USART_IsEnabledIT_TXE_TXFNF	16	static
+../Core/Src/stm32g4xx_it.c:85:6:NMI_Handler	4	static
+../Core/Src/stm32g4xx_it.c:100:6:HardFault_Handler	4	static
+../Core/Src/stm32g4xx_it.c:115:6:MemManage_Handler	4	static
+../Core/Src/stm32g4xx_it.c:130:6:BusFault_Handler	4	static
+../Core/Src/stm32g4xx_it.c:145:6:UsageFault_Handler	4	static
+../Core/Src/stm32g4xx_it.c:160:6:SVC_Handler	4	static
+../Core/Src/stm32g4xx_it.c:173:6:DebugMon_Handler	4	static
+../Core/Src/stm32g4xx_it.c:186:6:PendSV_Handler	4	static
+../Core/Src/stm32g4xx_it.c:199:6:SysTick_Handler	8	static
+../Core/Src/stm32g4xx_it.c:220:6:USART3_IRQHandler	8	static
+../Core/Src/stm32g4xx_it.c:290:6:TIM6_DAC_IRQHandler	4	static

@@ -1,0 +1,8 @@
+../SISTEM/buf.c:62:6:BUF_init	1
+../SISTEM/buf.c:72:18:BUF_flush	1
+../SISTEM/buf.c:84:18:BUF_store_byte	4
+../SISTEM/buf.c:105:18:BUF_store_bytes	4
+../SISTEM/buf.c:139:18:BUF_get_byte	3
+../SISTEM/buf.c:159:18:BUF_get_bytes	4
+../SISTEM/buf.c:187:10:BUF_get_data_size	2
+../SISTEM/buf.c:202:10:BUF_get_free_size	2

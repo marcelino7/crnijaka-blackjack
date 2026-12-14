@@ -1,0 +1,4 @@
+../BLEKĐEK/igrca.c:39:21:map_kbd_input	16	static
+../BLEKĐEK/igrca.c:57:11:ime_tipke	16	static
+../BLEKĐEK/igrca.c:72:7:TEST_one_button	16	static
+../BLEKĐEK/igrca.c:84:7:TEST_button_ime	16	static

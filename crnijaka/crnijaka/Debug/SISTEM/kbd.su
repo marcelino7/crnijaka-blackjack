@@ -1,0 +1,8 @@
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_gpio.h:813:26:LL_GPIO_IsInputPinSet	16	static
+../SISTEM/kbd.c:147:6:KBD_init	16	static
+../SISTEM/kbd.c:227:6:KBD_scan	16	static
+../SISTEM/kbd.c:279:16:KBD_get_pressed_button	16	static
+../SISTEM/kbd.c:349:9:KBD_is_button_state_pressed	16	static
+../SISTEM/kbd.c:379:6:KBD_flush	8	static
+../SISTEM/kbd.c:388:9:KBD_any_button_been_pressed	8	static
+../SISTEM/kbd.c:406:6:KBD_demo	16	static

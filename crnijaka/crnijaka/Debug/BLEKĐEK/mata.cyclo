@@ -1,0 +1,5 @@
+../BLEKĐEK/mata.c:40:6:MATH_init_random_generator	1
+../BLEKĐEK/mata.c:50:9:MATH_random_integer_number_from_interval	1
+../BLEKĐEK/mata.c:63:8:MATH_random_sign	2
+../BLEKĐEK/mata.c:79:10:MATH_calculate_distance_between_points	1
+../BLEKĐEK/mata.c:106:6:MATH_demo_random_integer_number_from_interval	2

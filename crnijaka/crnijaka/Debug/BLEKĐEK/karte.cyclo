@@ -1,0 +1,16 @@
+../BLEKĐEK/karte.c:21:6:CARD_init	1
+../BLEKĐEK/karte.c:27:9:CARD_draw	1
+../BLEKĐEK/karte.c:35:13:karta_vrednost	14
+../BLEKĐEK/karte.c:56:13:karta_barva	5
+../BLEKĐEK/karte.c:67:9:karta_vrednost_crnijaka	3
+../BLEKĐEK/karte.c:75:6:karta_dve_roka	1
+../BLEKĐEK/karte.c:93:9:karta_save_roka	1
+../BLEKĐEK/karte.c:115:9:vsota_roka_crnijaka	5
+../BLEKĐEK/karte.c:140:17:CARD_barva_karte	3
+../BLEKĐEK/karte.c:152:13:zafilana_kara	3
+../BLEKĐEK/karte.c:175:13:zafilan_trikotnik_spodnji_del	2
+../BLEKĐEK/karte.c:190:13:zafilan_trikotnik_zgornji_del	2
+../BLEKĐEK/karte.c:205:13:CARD_draw_suit_symbol	5
+../BLEKĐEK/karte.c:248:7:CARD_draw_gui	2
+../BLEKĐEK/karte.c:282:6:TEST_cards	1
+../BLEKĐEK/karte.c:297:6:TEST_1	1

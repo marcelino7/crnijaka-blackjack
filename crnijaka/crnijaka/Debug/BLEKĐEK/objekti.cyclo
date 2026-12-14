@@ -1,0 +1,6 @@
+../BLEKĐEK/objekti.c:71:6:OBJ_init	1
+../BLEKĐEK/objekti.c:98:6:OBJ_init_game_status	1
+../BLEKĐEK/objekti.c:109:6:OBJ_init_canvas	1
+../BLEKĐEK/objekti.c:157:6:OBJ_init_splash_screen	1
+../BLEKĐEK/objekti.c:186:6:OBJ_init_background	1
+../BLEKĐEK/objekti.c:218:6:OBJ_init_press_any_key_sprite	1

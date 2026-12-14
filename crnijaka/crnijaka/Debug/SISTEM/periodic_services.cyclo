@@ -1,0 +1,7 @@
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:2023:22:LL_TIM_EnableCounter	1
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:5921:22:LL_TIM_EnableIT_UPDATE	1
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:5932:22:LL_TIM_DisableIT_UPDATE	1
+../SISTEM/periodic_services.c:27:6:PSERV_init	1
+../SISTEM/periodic_services.c:32:6:PSERV_enable	1
+../SISTEM/periodic_services.c:36:6:PSERV_disable	1
+../SISTEM/periodic_services.c:40:6:PSERV_run_services_Callback	1

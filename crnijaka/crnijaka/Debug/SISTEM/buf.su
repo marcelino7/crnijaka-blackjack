@@ -1,0 +1,8 @@
+../SISTEM/buf.c:62:6:BUF_init	24	static
+../SISTEM/buf.c:72:18:BUF_flush	16	static
+../SISTEM/buf.c:84:18:BUF_store_byte	16	static
+../SISTEM/buf.c:105:18:BUF_store_bytes	32	static
+../SISTEM/buf.c:139:18:BUF_get_byte	16	static
+../SISTEM/buf.c:159:18:BUF_get_bytes	32	static
+../SISTEM/buf.c:187:10:BUF_get_data_size	24	static
+../SISTEM/buf.c:202:10:BUF_get_free_size	24	static

@@ -1,0 +1,9 @@
+../SISTEM/lcd.c:53:14:LCD_IO_Init	8	static
+../SISTEM/lcd.c:78:6:LCD_FillRect	32	static
+../SISTEM/lcd.c:103:6:LCD_Init	8	static
+../SISTEM/lcd.c:132:6:LCD_ClearScreen	24	static
+../SISTEM/lcd.c:147:6:LCD_demo_simple	16	static
+../SISTEM/lcd.c:184:6:UserPixelSetFunction	24	static
+../SISTEM/lcd.c:200:12:_HW_FillFrame_	56	static
+../SISTEM/lcd.c:221:6:LCD_uGUI_init	16	static
+../SISTEM/lcd.c:245:6:LCD_uGUI_demo_Misko3	16	static
