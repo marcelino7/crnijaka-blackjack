@@ -1,5 +1,4 @@
 # Črnijaka: Blackjack on an STM32
-
 A blackjack game written in C for an STM32G474QE board with a 320×240 ILI9341 LCD and push buttons. You play against the dealer, with card graphics on the screen and a game log over the serial port.
 
 The code comments are in Slovenian.
@@ -52,4 +51,4 @@ To see the game log, open the USART3 serial port at 115200 baud.
 
 - Parts of the graphics and system modules are by other authors, including Gasper and Bostjan, as noted in the file headers.
 - [µGUI](http://www.embeddedlightning.com/) by Achim Döbler.
-- STM32 HAL and CMSIS by STMicroelectronics and Arm; see the licence files in `Drivers/`.
+- STM32 HAL and CMSIS by STMicroelectronics and Arm; see the licence files in `Drivers/`. 
